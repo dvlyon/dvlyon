@@ -18,6 +18,8 @@
   <a href="https://twitter.com/dvlyon"><img src="https://img.shields.io/badge/X-1a1326?style=for-the-badge&logo=x&logoColor=d9c8f2" alt="X" /></a>
   <a href="https://twitch.tv/dvlyon"><img src="https://img.shields.io/badge/Twitch-1a1326?style=for-the-badge&logo=twitch&logoColor=d9c8f2" alt="Twitch" /></a>
   <a href="https://www.youtube.com/channel/UCmSiUKQ4jwp2GJVMNGDBJPA"><img src="https://img.shields.io/badge/YouTube-1a1326?style=for-the-badge&logo=youtube&logoColor=d9c8f2" alt="YouTube" /></a>
+  <a href="https://instagram.com/dvlyon"><img src="https://img.shields.io/badge/Instagram-1a1326?style=for-the-badge&logo=instagram&logoColor=d9c8f2" alt="Instagram" /></a>
+  <a href="https://www.tiktok.com/@dvlyon"><img src="https://img.shields.io/badge/TikTok-1a1326?style=for-the-badge&logo=tiktok&logoColor=d9c8f2" alt="TikTok" /></a>
 </p>
 
 ---
