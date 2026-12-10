@@ -55,10 +55,5 @@ A fictional universe I'm building across written media and videogames. All in de
 ---
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dvlyon&show_icons=true&include_all_commits=true&hide_rank=true&hide=issues,contribs&hide_border=true&bg_color=14101c&title_color=d9c8f2&text_color=b8a9cc&icon_color=e05a6b&ring_color=d9c8f2" alt="GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dvlyon&layout=compact&hide_border=true&bg_color=14101c&title_color=d9c8f2&text_color=b8a9cc" alt="Top languages" height="165" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com/?user=dvlyon&hide_border=true&background=14101c&ring=d9c8f2&fire=e05a6b&currStreakNum=f2eaff&sideNums=f2eaff&currStreakLabel=d9c8f2&sideLabels=b8a9cc&dates=8a7a9e" alt="GitHub streak" />
 </p>
