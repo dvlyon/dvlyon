@@ -11,6 +11,7 @@ on:
     paths:
       - .github/workflows/profile-cards.yml
       - .github/scripts/streak-card.mjs
+      - .github/scripts/trophy-card.ts
 
 concurrency:
   group: profile-cards-${{ github.ref }}
@@ -50,6 +51,25 @@ jobs:
         run: node .github/scripts/streak-card.mjs "${{ github.repository_owner }}" profile/streak.svg
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Check out trophy renderer
+        uses: actions/checkout@v6
+        with:
+          repository: ryo-ma/github-profile-trophy
+          ref: 43736b50a82fca73c8df1c81abb40aa03519975c
+          path: .trophy-src
+          persist-credentials: false
+
+      - name: Set up Deno
+        uses: denoland/setup-deno@22d081ff2d3a40755e97629de92e3bcbfa7cf2ed # v2.0.5
+        with:
+          deno-version: v1.x
+
+      - name: Generate trophy card
+        run: deno run --allow-net --allow-env --allow-read --allow-write .github/scripts/trophy-card.ts "${{ github.repository_owner }}" profile/trophies.svg
+        env:
+          TROPHY_SRC: .trophy-src
+          GITHUB_TOKEN1: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Commit cards
         run: |
