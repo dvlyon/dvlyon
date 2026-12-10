@@ -55,6 +55,10 @@ A fictional universe I'm building across written media and videogames. All in de
 ---
 
 <p align="center">
+  <img src="./profile/trophies.svg" alt="GitHub trophies" />
+</p>
+
+<p align="center">
   <img src="./profile/stats.svg" alt="GitHub stats" height="165" />
   <img src="./profile/top-langs.svg" alt="Top languages" height="165" />
 </p>
