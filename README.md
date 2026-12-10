@@ -55,5 +55,10 @@ A fictional universe I'm building across written media and videogames. All in de
 ---
 
 <p align="center">
+  <img src="./profile/stats.svg" alt="GitHub stats" height="165" />
+  <img src="./profile/top-langs.svg" alt="Top languages" height="165" />
+</p>
+
+<p align="center">
   <img src="https://streak-stats.demolab.com/?user=dvlyon&hide_border=true&background=14101c&ring=d9c8f2&fire=e05a6b&currStreakNum=f2eaff&sideNums=f2eaff&currStreakLabel=d9c8f2&sideLabels=b8a9cc&dates=8a7a9e" alt="GitHub streak" />
 </p>
