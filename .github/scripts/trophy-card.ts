@@ -21,16 +21,16 @@ const THEME = {
   NEXT_RANK_BAR: "#e05a6b",
   S_RANK_BASE: "#ffd700",
   S_RANK_SHADOW: "#b8860b",
-  S_RANK_TEXT: "#14101c",
+  S_RANK_TEXT: "#ffd700",
   A_RANK_BASE: "#d9c8f2",
   A_RANK_SHADOW: "#8a7a9e",
-  A_RANK_TEXT: "#14101c",
+  A_RANK_TEXT: "#d9c8f2",
   B_RANK_BASE: "#b08d57",
   B_RANK_SHADOW: "#7a5f35",
-  B_RANK_TEXT: "#14101c",
+  B_RANK_TEXT: "#d9a66a",
   DEFAULT_RANK_BASE: "#8a7a9e",
   DEFAULT_RANK_SHADOW: "#4a3f5c",
-  DEFAULT_RANK_TEXT: "#14101c",
+  DEFAULT_RANK_TEXT: "#b8a9cc",
 };
 
 const [username, outputPath = "profile/trophies.svg"] = Deno.args;
