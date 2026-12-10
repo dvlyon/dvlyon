@@ -10,6 +10,7 @@ on:
   push:
     paths:
       - .github/workflows/profile-cards.yml
+      - .github/scripts/streak-card.mjs
 
 concurrency:
   group: profile-cards-${{ github.ref }}
@@ -44,6 +45,11 @@ jobs:
           path: profile/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: "true"
+
+      - name: Generate streak card
+        run: node .github/scripts/streak-card.mjs "${{ github.repository_owner }}" profile/streak.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Commit cards
         run: |
