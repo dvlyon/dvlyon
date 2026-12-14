@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">David Lyon&#39;s GitHub Stats, Rank: C+</title>
-        <desc id="descId">Total Stars Earned: 3, Total Commits  : 106, Total PRs: 35</desc>
+        <desc id="descId">Total Stars Earned: 3, Total Commits  : 106, Total PRs: 37</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 215.97310577108152;
+        stroke-dashoffset: 214.91546633896695;
       }
     }
   
@@ -188,7 +188,7 @@
         x="174.01"
         y="12.5"
         data-testid="prs"
-      >35</text>
+      >37</text>
     </g>
   </g>
     </svg>
